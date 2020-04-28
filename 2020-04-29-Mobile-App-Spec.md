@@ -1,16 +1,33 @@
 # 1G Mobile Design Spec
 
 ## Must Do
-Use FOSS componants as much as possible
-Public dev
-Permissive licence
-Connect to web services 
 
-## Should Do
+* Be developed and deployed in under 4 weeks
+* Use FOSS componants as much as possible
+* Public dev
+* Permissive licence
+* Connect to web services 
+* Search for location
+* Select basemaps (OSM, Bing Sat)
+* Display Legend (not in pop up in middle of screen)
+* Add Data (Web Services)
+* Select Data from 1G registered Web Services
+* Visualise WMS, WMTS, WFS, KML, GeoJSON, CSV, CZML, GPX
+* Ability to Share maps (via wmc or otherwise) 
+* Export Map as JPG/PNG/PDF
 
 ## May Do/Future
 
+* Add User Data
+* Use Portrayal services
+* Split Screen Data Comparison 
+* WPS support
+* 3D and 4D visualisation
+* Ability to create story maps
+
 ## Must Not Do
+
+Use pop up windows to display info/legends
 
 # Current Frameworks/Other Apps 
 
