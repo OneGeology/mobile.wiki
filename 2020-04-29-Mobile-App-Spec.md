@@ -31,6 +31,12 @@ Use pop up windows to display info/legends
 
 # Current Frameworks/Other Apps 
 
+## Mapstor
+
+https://mapstore.geo-solutions.it/mapstore/
+
+Openlayers/Leaflet/React
+
 ## Earth Explorer 3D Map
 
 Built on TerriaJS
