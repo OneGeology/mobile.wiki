@@ -19,6 +19,7 @@
 * Be standards driven
 * Have global coverage
 * Export data
+* Support EPSG:4326 and CRS:84
 
 ## May Do/Future
 
@@ -32,6 +33,8 @@
 * WCS/WCPS support
 * Complex Query of underlying data
 * Connect to non-OGC web services
+* Switch projections
+* Reprojection
 
 ## Must Not Do
 
