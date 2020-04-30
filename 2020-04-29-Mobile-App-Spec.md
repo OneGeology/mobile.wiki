@@ -12,7 +12,8 @@
 * Display Legend (not in pop up in middle of screen)
 * Add Data (OGC Web Services)
 * Select Data from 1G registered Web Services (CSW support)
-* Visualise WMS, WMTS, WFS (simple feature, multiple formats), KML(vector and raster by reference), GeoJSON (RFC 7946), CSV, CZML, GPX
+* Visualise WMS, WMTS, WFS (simple feature, multiple formats), KML(vector and raster by reference), GeoJSON (RFC 7946), CSV, GPX
+    * These formats may be the output formats of an OGC web service GeoJSON, KML (vector), CSV, GPX
 * Ability to Share maps (via WMC or otherwise, import and export workspace) 
 * Generate report (map view +) as JPG/PNG/PDF
 * Simple Query of underlying data
@@ -24,10 +25,12 @@
 ## May Do/Future
 
 * Add User Data
+    * by direct upload of GeoJSON, KML (vector), CSV, GPX
 * Allow re-portrayal of services through dynamic query
 * Allow re-portrayal of services through selected styles
 * Split Screen Data Comparison 
 * WPS support
+* Support CZML
 * 3D and 4D visualisation
 * Ability to create story maps
 * WCS/WCPS support
