@@ -3,27 +3,35 @@
 ## Must Do
 
 * Be developed and deployed in under 4 weeks
-* Use FOSS componants as much as possible
+* Use FOSS components as much as possible
 * Public dev
 * Permissive licence
-* Connect to web services 
+* Connect to OGC web services 
 * Search for location
 * Select basemaps (OSM, Bing Sat)
 * Display Legend (not in pop up in middle of screen)
-* Add Data (Web Services)
-* Select Data from 1G registered Web Services
-* Visualise WMS, WMTS, WFS, KML, GeoJSON, CSV, CZML, GPX
-* Ability to Share maps (via wmc or otherwise) 
-* Export Map as JPG/PNG/PDF
+* Add Data (OGC Web Services)
+* Select Data from 1G registered Web Services (CSW support)
+* Visualise WMS, WMTS, WFS (simple feature, multiple formats), KML(vector and raster by reference), GeoJSON (RFC 7946), CSV, CZML, GPX
+* Ability to Share maps (via WMC or otherwise, import and export workspace) 
+* Generate report (map view +) as JPG/PNG/PDF
+* Simple Query of underlying data
+* Be standards driven
+* Have global coverage
+* Export data
 
 ## May Do/Future
 
 * Add User Data
-* Use Portrayal services
+* Allow re-portrayal of services through dynamic query
+* Allow re-portrayal of services through selected styles
 * Split Screen Data Comparison 
 * WPS support
 * 3D and 4D visualisation
 * Ability to create story maps
+* WCS/WCPS support
+* Complex Query of underlying data
+* Connect to non-OGC web services
 
 ## Must Not Do
 
@@ -58,7 +66,7 @@ Supported formats are:
 * CSV - Comma Separated Value Text file - with Latitude and Longitude or with known column/field names like state, zipcode,country and other regional mapping fields
 * JSON Catalog files - data layers defined in a JSON file.
 * Users can load online mapping services:
-* ESRI Dynamic REST Mapping Services (MapServer, FeatureServer,ImageServer)
+* ESRI Dynamic REST Mapping Services (MapServer, FeatureServer, ImageServer)
 * OGC Mapping Services (WMS, WFS, WCS, WMTS)
 * Raster Tile Servers - XYZ URL
 * Vector Tile Server - XYZ URL
