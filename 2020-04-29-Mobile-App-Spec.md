@@ -35,7 +35,13 @@ Use pop up windows to display info/legends
 
 https://mapstore.geo-solutions.it/mapstore/
 
-Openlayers/Leaflet/React
+Lightweight framework - Openlayers/Leaflet/React
+
+https://github.com/geosolutions-it/MapStore2
+
+Nice examaple - https://mapstore.geo-solutions.it/mapstore/#/viewer/openlayers/451 
+
+Can't seem to add WFS which is a requirement. 
 
 ## Earth Explorer 3D Map
 
