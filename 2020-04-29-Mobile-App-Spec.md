@@ -14,7 +14,6 @@
 * Select Data from 1G registered Web Services (CSW support)
 * Visualise WMS, WMTS, WFS (simple feature, multiple formats), KML (vector and raster by reference), GeoJSON (RFC 7946), CSV, GPX
     * These formats may be the output formats of an OGC web service GeoJSON, KML (vector), CSV, GPX
-* Ability to Share maps (via WMC or otherwise, import and export workspace) 
 * Generate report (map view +) as JPG/PNG/PDF
 * Simple Query of underlying data
 * Be standards driven
@@ -38,6 +37,10 @@
 * Connect to non-OGC web services
 * Switch projections
 * Reprojection
+* Ability to share maps via bookmarks
+    * Share and save the environment you are working on to return to the same environment (like UKSO, TerriaJS, QGIS)
+* Ability to share workspaces (via WMC or OWS context or other standard) 
+    * To allow sharing cross platform (like OneGeology Portal as part of export import, could also be used as a bookmarking mechanism, like OneGeology Portal)
 
 ## Must Not Do
 
