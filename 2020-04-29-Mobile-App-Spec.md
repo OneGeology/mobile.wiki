@@ -162,6 +162,10 @@ Features
 * Comparison tools - Compare your datasets using the image splitter and date picker. Works best to compare data at different points in time, or different datasets.
 * LIVE DATA CATALOGUES - Present a dynamic catalogue for existing WMS, ArcGIS, CKAN, CSW, Socrata, WMTS of WFS server, curate the catalogue by hand, or use any combination thereof.
 
+### Deployent Option? 
+
+Can we use https://cordova.apache.org/ to quickly package a an existing wep app like TerriaMap...?
+
 ## OneGeology Portal
 
 http://portal.onegeology.org/OnegeologyGlobal/ 
