@@ -2,7 +2,7 @@
 
 ## Must Do
 
-* Be developed and deployed in under 4 weeks
+* Be developed and deployed in under 10 weeks
 * Use FOSS components as much as possible
 * Public dev
 * Permissive licence
