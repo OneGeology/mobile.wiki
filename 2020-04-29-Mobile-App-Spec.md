@@ -1,5 +1,11 @@
 # 1G Mobile Design Spec
 
+## Vision
+
+Web application, to be developed initially with BGS as part of ODA, but for wider use and distribution/development by the wider community.  An application to allow users to access standards based view and download services through their phone.
+
+
+
 ## Must Do
 
 * Be developed and deployed in under 10 weeks
